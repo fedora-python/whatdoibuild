@@ -28,7 +28,6 @@ akonadi-server
 antlr4-project
 python-ase
 python-astroid
-python-asyncssh
 python-backrefs
 python-beartype
 python-behave
@@ -47,6 +46,7 @@ dftd4
 dionaea
 python-django-cacheops
 python-et_xmlfile
+python-eval-type-backport
 python-exiv2
 python-exrex
 python-extras
