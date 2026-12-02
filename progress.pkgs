@@ -46,7 +46,6 @@ dftd4
 dionaea
 python-django-cacheops
 python-et_xmlfile
-python-eval-type-backport
 python-exiv2
 python-exrex
 python-extras
@@ -55,7 +54,6 @@ python-fsleyes-widgets
 python-gast
 gdal
 python-gpxpy
-python-graph-tool
 python-html5-parser
 python-indexed_gzip
 python-inquirer
