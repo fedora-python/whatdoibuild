@@ -8,14 +8,12 @@ cockpit
 collectd
 criu
 quodlibet
-getdp
 glade
 gnumeric
 httpie
 kicad
 lammps
 libarrow
-mlpack
 mock
 nfsometer
 nordugrid-arc
@@ -60,7 +58,6 @@ python-inquirer
 jc
 python-kajiki
 koan
-lasso
 libloc
 libpst
 python-lmdb
