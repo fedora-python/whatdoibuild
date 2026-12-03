@@ -95,7 +95,7 @@
           "tests"
         ],
         "id": "python-pbr:tests:bootstrap:::",
-        "srpm_filename": "python-pbr-7.1.3-2.fc46.src.rpm",
+        "srpm_filename": "python-pbr-7.1.3-3.fc46.src.rpm",
         "buildrequires": [
           "(python3dist(tomli) if python3-devel < 3.11)",
           "git-core",
@@ -205,7 +205,7 @@
           "tests"
         ],
         "id": "python-hypothesis:doc-tests::::",
-        "srpm_filename": "python-hypothesis-6.151.9-7.fc46.src.rpm",
+        "srpm_filename": "python-hypothesis-6.151.9-9.fc46.src.rpm",
         "buildrequires": [
           "(python3dist(sortedcontainers) < 3~~ with python3dist(sortedcontainers) >= 2.1)",
           "(python3dist(tomli) if python3-devel < 3.11)",
@@ -376,7 +376,7 @@
           "bootstrap"
         ],
         "id": "python-virtualenv::bootstrap:::",
-        "srpm_filename": "python-virtualenv-21.14.8-4.fc46~bootstrap.src.rpm",
+        "srpm_filename": "python-virtualenv-21.15.6-2.fc46~bootstrap.src.rpm",
         "buildrequires": [
           "(python3dist(distlib) < 1~~ with python3dist(distlib) >= 0.4.3)",
           "(python3dist(filelock) < 5~~ with python3dist(filelock) >= 3.12.2)",
@@ -386,6 +386,7 @@
           "python-pip-wheel >= 25.1",
           "python-setuptools-wheel >= 70.1",
           "python3-devel",
+          "python3dist(hatch-fancy-pypi-readme) >= 25.1",
           "python3dist(hatch-vcs) >= 0.5",
           "python3dist(hatchling) >= 1.28",
           "python3dist(packaging)",
@@ -401,14 +402,14 @@
           "bootstrap"
         ],
         "id": "babel::bootstrap:::",
-        "srpm_filename": "babel-2.18.0-5.fc46~bootstrap.src.rpm",
+        "srpm_filename": "babel-2.19.0-2.fc46~bootstrap.src.rpm",
         "buildrequires": [
+          "(python3dist(hatchling) >= 1.27 with python3dist(hatchling) < 2)",
           "(python3dist(tomli) if python3-devel < 3.11)",
           "pyproject-rpm-macros",
           "python3-devel",
           "python3dist(packaging)",
-          "python3dist(pip) >= 19",
-          "python3dist(setuptools) >= 40.8"
+          "python3dist(pip) >= 19"
         ]
       }
     ],
@@ -547,7 +548,6 @@
           "tests"
         ],
         "id": "python-dateutil:tests::::",
-        "srpm_filename": "python-dateutil-2.9.0.post0-17.fc46.src.rpm",
         "buildrequires": [
           "(python3dist(tomli) if python3-devel < 3.11)",
           "make",
@@ -724,7 +724,7 @@
           "check"
         ],
         "id": "python-matplotlib:check::::",
-        "srpm_filename": "python-matplotlib-3.11.2-2.fc46.src.rpm",
+        "srpm_filename": "python-matplotlib-3.11.2-3.fc46.src.rpm",
         "buildrequires": [
           "((python3dist(meson-python) < 0.17~~ or python3dist(meson-python) >= 0.18) with python3dist(meson-python) >= 0.13.2)",
           "((python3dist(pybind11) < 2.13.3 or python3dist(pybind11) > 2.13.3) with python3dist(pybind11) >= 2.13.2)",
@@ -1375,7 +1375,7 @@
           "bootstrap"
         ],
         "id": "python-contourpy::bootstrap:::",
-        "srpm_filename": "python-contourpy-1.4.0-2.fc46~bootstrap.src.rpm",
+        "srpm_filename": "python-contourpy-1.4.0-3.fc46~bootstrap.src.rpm",
         "buildrequires": [
           "((python3dist(pybind11) < 2.13.3 or python3dist(pybind11) > 2.13.3) with python3dist(pybind11) >= 2.13.2)",
           "(python3dist(tomli) if python3-devel < 3.11)",
@@ -1389,7 +1389,7 @@
           "python3dist(pip) >= 19",
           "python3dist(pytest)",
           "python3dist(pytest-cov)",
-          "python3dist(pytest-rerunfailures) < 16~~",
+          "python3dist(pytest-rerunfailures)",
           "python3dist(pytest-xdist)",
           "python3dist(wurlitzer)"
         ]
@@ -1428,7 +1428,7 @@
           "interpolatable_extra"
         ],
         "id": "fonttools:graphite_extra-interpolatable_extra-plot_extra-symfont_extra-tests-ufo_extra-woff_extra::::",
-        "srpm_filename": "fonttools-4.68.0-1.fc46.src.rpm",
+        "srpm_filename": "fonttools-4.69.1-1.fc46.src.rpm",
         "buildrequires": [
           "(python3dist(tomli) if python3-devel < 3.11)",
           "gcc",
@@ -1605,7 +1605,7 @@
           "extras"
         ],
         "id": "python-lxml:extras::::",
-        "srpm_filename": "python-lxml-6.1.2-2.fc46.src.rpm",
+        "srpm_filename": "python-lxml-6.1.2-3.fc46.src.rpm",
         "buildrequires": [
           "(python3dist(tomli) if python3-devel < 3.11)",
           "gcc",
@@ -1715,16 +1715,17 @@
           "bootstrap"
         ],
         "id": "python-mdit-py-plugins::bootstrap:::",
-        "srpm_filename": "python-mdit-py-plugins-0.6.1-3.fc46~bootstrap.src.rpm",
+        "srpm_filename": "python-mdit-py-plugins-0.7.0-2.fc46~bootstrap.src.rpm",
         "buildrequires": [
           "(python3dist(flit-core) < 4~~ with python3dist(flit-core) >= 3.4)",
-          "(python3dist(markdown-it-py) < 5~~ with python3dist(markdown-it-py) >= 2)",
+          "(python3dist(markdown-it-py) < 5~~ with python3dist(markdown-it-py) >= 3)",
           "(python3dist(tomli) if python3-devel < 3.11)",
           "pyproject-rpm-macros",
           "python3-devel",
           "python3dist(packaging)",
           "python3dist(pip) >= 19",
-          "python3dist(pytest)"
+          "python3dist(pytest)",
+          "python3dist(pytest-timeout)"
         ]
       }
     ],
@@ -1863,7 +1864,7 @@
           "bootstrap"
         ],
         "id": "python-openstackclient::bootstrap:::",
-        "srpm_filename": "python-openstackclient-10.5.0-3.fc46~bootstrap.src.rpm",
+        "srpm_filename": "python-openstackclient-10.6.0-2.fc46~bootstrap.src.rpm",
         "buildrequires": [
           "(python3dist(tomli) if python3-devel < 3.11)",
           "git-core",
@@ -1871,13 +1872,13 @@
           "pyproject-rpm-macros",
           "python3-babel",
           "python3-devel",
-          "python3dist(cliff) >= 4.13",
+          "python3dist(cliff) >= 4.17",
           "python3dist(cryptography) >= 2.7",
           "python3dist(ddt) >= 1.0.1",
           "python3dist(fixtures) >= 3",
           "python3dist(iso8601) >= 0.1.11",
-          "python3dist(openstacksdk) >= 4.21",
-          "python3dist(osc-lib) >= 4.6",
+          "python3dist(openstacksdk) >= 4.24",
+          "python3dist(osc-lib) >= 4.7",
           "python3dist(oslo-i18n) >= 3.15.3",
           "python3dist(packaging)",
           "python3dist(pbr) >= 2",
@@ -1890,7 +1891,7 @@
           "python3dist(stestr) >= 1",
           "python3dist(stevedore) >= 2.0.1",
           "python3dist(testtools) >= 2.2",
-          "python3dist(tox) >= 4.3",
+          "python3dist(tox) >= 4.28",
           "python3dist(tox-current-env) >= 0.0.16",
           "python3dist(wrapt) >= 1.7",
           "systemd-rpm-macros"
@@ -2108,7 +2109,7 @@
           "tests"
         ],
         "id": "python-authlib:tests::::",
-        "srpm_filename": "python-authlib-1.9.5-2.fc46.src.rpm",
+        "srpm_filename": "python-authlib-1.9.10-3.fc46.src.rpm",
         "buildrequires": [
           "(python3dist(tomli) if python3-devel < 3.11)",
           "pyproject-rpm-macros",
@@ -2238,15 +2239,14 @@
           "tests"
         ],
         "id": "python-zope-exceptions:tests::::",
-        "srpm_filename": "python-zope-exceptions-6.0-7.fc46.src.rpm",
+        "srpm_filename": "python-zope-exceptions-6.1-1.fc46.src.rpm",
         "buildrequires": [
+          "(python3dist(setuptools) < 82~~ with python3dist(setuptools) >= 78.1.1)",
           "(python3dist(tomli) if python3-devel < 3.11)",
           "pyproject-rpm-macros",
           "python3-devel",
           "python3dist(packaging)",
           "python3dist(pip) >= 19",
-          "python3dist(setuptools)",
-          "python3dist(setuptools) >= 78.1.1",
           "python3dist(wheel)",
           "python3dist(zope-interface)"
         ]
@@ -2432,7 +2432,7 @@
           "tests"
         ],
         "id": "python-astropy-iers-data:tests::::",
-        "srpm_filename": "python-astropy-iers-data-0.2026.11.9.0.35.9-2.fc46.src.rpm",
+        "srpm_filename": "python-astropy-iers-data-0.2026.11.23.0.35.53-2.fc46.src.rpm",
         "buildrequires": [
           "(python3dist(tomli) if python3-devel < 3.11)",
           "pyproject-rpm-macros",
@@ -2450,27 +2450,26 @@
           "bootstrap"
         ],
         "id": "python-pymongo::bootstrap:::",
-        "srpm_filename": "python-pymongo-4.13.2-7.fc46~bootstrap.1.src.rpm",
+        "srpm_filename": "python-pymongo-4.20.2-1.fc46~bootstrap.1.src.rpm",
         "buildrequires": [
-          "(python3dist(dnspython) < 3~~ with python3dist(dnspython) >= 1.16)",
+          "(python3dist(dnspython) < 3~~ with python3dist(dnspython) >= 2.7)",
+          "(python3dist(requests) < 3~~ with python3dist(requests) >= 2.23)",
           "(python3dist(tomli) if python3-devel < 3.11)",
           "gcc",
           "make",
           "pyproject-rpm-macros",
           "python3-devel",
-          "python3dist(cryptography) >= 2.5",
+          "python3dist(cryptography) >= 47",
           "python3dist(hatch-requirements-txt) >= 0.4.1",
           "python3dist(hatchling) > 1.24.0",
           "python3dist(packaging)",
           "python3dist(pip) >= 19",
-          "python3dist(pyopenssl) >= 17.2",
+          "python3dist(pyopenssl) >= 26.2",
           "python3dist(pytest) >= 8.2",
           "python3dist(pytest-asyncio) >= 0.23",
-          "python3dist(python-snappy)",
-          "python3dist(requests) < 3~~",
-          "python3dist(service-identity) >= 18.1",
-          "python3dist(setuptools) >= 65",
-          "python3dist(zstandard)"
+          "python3dist(python-snappy) >= 0.7.3",
+          "python3dist(service-identity) >= 24.2",
+          "python3dist(setuptools) >= 65"
         ]
       }
     ],
@@ -2506,7 +2505,7 @@
           "inline_snapshot_tests"
         ],
         "id": "python-pydantic-core:inline_snapshot_tests::::",
-        "srpm_filename": "python-pydantic-core-2.50.4-2.fc46.src.rpm",
+        "srpm_filename": "python-pydantic-core-2.50.5-3.fc46.src.rpm",
         "buildrequires": [
           "(crate(ahash/default) >= 0.8.12 with crate(ahash/default) < 0.9.0~)",
           "(crate(base64/default) >= 0.23.1 with crate(base64/default) < 0.24.0~)",
