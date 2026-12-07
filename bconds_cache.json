@@ -2499,13 +2499,13 @@
         ]
       }
     ],
-    "python-pydantic-core": [
+    "python-pydantic": [
       {
         "withouts": [
           "inline_snapshot_tests"
         ],
-        "id": "python-pydantic-core:inline_snapshot_tests::::",
-        "srpm_filename": "python-pydantic-core-2.50.5-3.fc46.src.rpm",
+        "id": "python-pydantic:inline_snapshot_tests::::",
+        "srpm_filename": "python-pydantic-2.14.4-3.fc46.src.rpm",
         "buildrequires": [
           "(crate(ahash/default) >= 0.8.12 with crate(ahash/default) < 0.9.0~)",
           "(crate(base64/default) >= 0.23.1 with crate(base64/default) < 0.24.0~)",
@@ -2539,23 +2539,34 @@
           "(crate(url/default) >= 2.5.8 with crate(url/default) < 3.0.0~)",
           "(crate(uuid/default) >= 1.23.2 with crate(uuid/default) < 2.0.0~)",
           "(crate(version_check/default) >= 0.9.5 with crate(version_check/default) < 0.10.0~)",
+          "(pyproject-rpm-macros >= 1.24.1 if pyproject-rpm-macros)",
           "(python3dist(maturin) < 2~~ with python3dist(maturin) >= 1.16)",
           "(python3dist(tomli) if python3-devel < 3.11)",
           "cargo-rpm-macros",
           "pyproject-rpm-macros",
           "python3-devel",
+          "python3dist(annotated-types) >= 0.6",
+          "python3dist(cloudpickle)",
           "python3dist(dirty-equals)",
+          "python3dist(email-validator) >= 2",
+          "python3dist(hatch-fancy-pypi-readme) >= 22.5",
+          "python3dist(hatchling)",
           "python3dist(hypothesis)",
+          "python3dist(jsonschema)",
           "python3dist(maturin) >= 1.16",
           "python3dist(numpy)",
           "python3dist(packaging)",
           "python3dist(pandas)",
           "python3dist(pip) >= 19",
+          "python3dist(pydantic-core) = 2.50.5",
           "python3dist(pytest)",
           "python3dist(pytest-mock)",
           "python3dist(python-dateutil)",
+          "python3dist(pytz)",
+          "python3dist(time-machine)",
           "python3dist(typing-extensions) >= 4.16",
           "python3dist(typing-inspection) >= 0.4.1",
+          "python3dist(typing-inspection) >= 0.4.4",
           "rust >= 1.88",
           "tomcli"
         ]

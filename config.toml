@@ -427,7 +427,7 @@ withs = ["bootstrap"]
 [[bconds.python-fastapi]]
 withs = ["bootstrap"]
 
-[[bconds.python-pydantic-core]]
+[[bconds.python-pydantic]]
 withouts = ["inline_snapshot_tests"]
 
 [[bconds.python-django5]]

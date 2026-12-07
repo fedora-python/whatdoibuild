@@ -1,9 +1,7 @@
 ansible-core
 python-apprise
-awscli2
 btrfs-backup-ng
 cantor
-ceph
 cockpit
 collectd
 criu
@@ -13,7 +11,6 @@ gnumeric
 httpie
 kicad
 lammps
-libarrow
 mock
 nfsometer
 nordugrid-arc
@@ -44,7 +41,6 @@ dftd4
 dionaea
 python-django-cacheops
 python-et_xmlfile
-python-exiv2
 python-exrex
 python-extras
 python-formerly
@@ -76,13 +72,11 @@ python-oletools::bootstrap:::
 onnxruntime
 opentrep
 openvino
-osbuild
 python-parsel
 python-parso
 python-persist-queue
 python-precis_i18n
 python-py-walk
-python-pydantic-core:inline_snapshot_tests::::
 pygame
 python-pygraphviz
 pyproj
@@ -107,7 +101,6 @@ root
 python-sentry-sdk
 python-serpent
 python-socksio
-python-sphinxygen
 python-stdlibs
 python-subliminal
 python-svgwrite
@@ -127,6 +120,5 @@ python-zope-configuration
 remmina
 rpm-head-signing
 rpmlint
-scribus
 systemtap
 tito
