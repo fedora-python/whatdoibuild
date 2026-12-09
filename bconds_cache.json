@@ -344,6 +344,24 @@
         ]
       }
     ],
+    "python-wcwidth": [
+      {
+        "withouts": [
+          "tests"
+        ],
+        "id": "python-wcwidth:tests::::",
+        "srpm_filename": "python-wcwidth-0.9.5-2.fc46.src.rpm",
+        "buildrequires": [
+          "(python3dist(tomli) if python3-devel < 3.11)",
+          "gcc",
+          "pyproject-rpm-macros",
+          "python3-devel",
+          "python3dist(packaging)",
+          "python3dist(pip) >= 19",
+          "python3dist(setuptools) >= 61"
+        ]
+      }
+    ],
     "pytest": [
       {
         "withouts": [
@@ -548,15 +566,17 @@
           "tests"
         ],
         "id": "python-dateutil:tests::::",
+        "srpm_filename": "python-dateutil-4.0.0-4.fc46.src.rpm",
         "buildrequires": [
           "(python3dist(tomli) if python3-devel < 3.11)",
           "make",
           "pyproject-rpm-macros",
           "python3-devel",
+          "python3dist(hatch-fancy-pypi-readme) >= 24.1",
+          "python3dist(hatch-vcs) >= 0.4",
+          "python3dist(hatchling) >= 1.27",
           "python3dist(packaging)",
           "python3dist(pip) >= 19",
-          "python3dist(setuptools)",
-          "python3dist(setuptools-scm)",
           "python3dist(sphinx)",
           "python3dist(sphinx-rtd-theme)"
         ]
@@ -3101,6 +3121,32 @@
         ]
       }
     ],
+    "python-cliff": [
+      {
+        "withs": [
+          "bootstrap"
+        ],
+        "id": "python-cliff::bootstrap:::",
+        "srpm_filename": "python-cliff-4.17.0-4.fc46~bootstrap.src.rpm",
+        "buildrequires": [
+          "(python3dist(tomli) if python3-devel < 3.11)",
+          "bash",
+          "pyproject-rpm-macros",
+          "python3-devel",
+          "python3-docutils",
+          "python3dist(autopage) >= 0.4",
+          "python3dist(cmd2) >= 4",
+          "python3dist(packaging)",
+          "python3dist(pbr) >= 2",
+          "python3dist(pbr) >= 6.1.1",
+          "python3dist(pip) >= 19",
+          "python3dist(prettytable) >= 0.7.2",
+          "python3dist(pyyaml) >= 3.12",
+          "python3dist(stevedore) >= 5.6",
+          "which"
+        ]
+      }
+    ],
     "python-stevedore": [
       {
         "withs": [
@@ -3140,6 +3186,27 @@
           "python3dist(pbr) >= 6.1.1",
           "python3dist(pip) >= 19",
           "python3dist(typing-extensions) >= 4.1"
+        ]
+      }
+    ],
+    "python-msal": [
+      {
+        "withs": [
+          "bootstrap"
+        ],
+        "id": "python-msal::bootstrap:::",
+        "srpm_filename": "python-msal-1.39.0-3.fc46~bootstrap.src.rpm",
+        "buildrequires": [
+          "(python3dist(cryptography) < 51~~ with python3dist(cryptography) >= 2.5)",
+          "(python3dist(pyjwt) < 3~~ with python3dist(pyjwt) >= 1)",
+          "(python3dist(pyjwt[crypto]) < 3~~ with python3dist(pyjwt[crypto]) >= 1)",
+          "(python3dist(requests) < 3~~ with python3dist(requests) >= 2)",
+          "pyproject-rpm-macros",
+          "python3-devel",
+          "python3dist(packaging)",
+          "python3dist(pip) >= 19",
+          "python3dist(pytest)",
+          "python3dist(setuptools) >= 40.8"
         ]
       }
     ],
