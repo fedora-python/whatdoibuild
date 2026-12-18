@@ -7,7 +7,6 @@ collectd
 criu
 httpie
 lammps
-link-grammar
 mock
 nordugrid-arc
 obs-studio
@@ -39,7 +38,6 @@ python-exrex
 python-extras
 python-falcon
 python-gast
-gdal
 pygobject3
 python-gpxpy
 python-html5-parser
@@ -53,7 +51,6 @@ libCombine
 libcomps
 libpst
 librepo
-libsvm
 python-lmdb
 lttng-tools
 python-lupa

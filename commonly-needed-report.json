@@ -565,7 +565,7 @@
     },
     {
       "component": "python-matplotlib",
-      "count": 31,
+      "count": 32,
       "prerel_abi_blocked": true,
       "blocked_by": [
         "dbus-python",
@@ -888,12 +888,13 @@
   ],
   "dependency_loops": [
     [
-      "python-itemadapter",
-      "python-itemadapter"
-    ],
-    [
       "kiwi",
       "kiwi"
+    ],
+    [
+      "python-itemadapter",
+      "python-itemloaders",
+      "python-itemadapter"
     ],
     [
       "python-itemadapter",
@@ -902,7 +903,6 @@
     ],
     [
       "python-itemadapter",
-      "python-itemloaders",
       "python-itemadapter"
     ],
     [
