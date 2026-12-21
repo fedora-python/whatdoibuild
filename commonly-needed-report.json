@@ -120,11 +120,6 @@
       ]
     },
     {
-      "component": "python-qt5",
-      "count": 52,
-      "prerel_abi_blocked": true
-    },
-    {
       "component": "python-dulwich",
       "count": 52,
       "blocked_by": [
@@ -170,7 +165,6 @@
       "blocked_by": [
         "ipython",
         "jupyterlab",
-        "libarrow",
         "python-aiohttp",
         "python-arrow",
         "python-asttokens",
@@ -206,11 +200,6 @@
         "python-zarr",
         "python-zmq"
       ]
-    },
-    {
-      "component": "python-pyqt6",
-      "count": 39,
-      "prerel_abi_blocked": true
     },
     {
       "component": "python-mpmath",
@@ -507,6 +496,26 @@
       "blocked_by": [
         "python-tornado"
       ]
+    },
+    {
+      "component": "python-shapely",
+      "count": 21,
+      "blocked_by": [
+        "pyproj",
+        "python-matplotlib"
+      ]
+    },
+    {
+      "component": "python-starlette",
+      "count": 21,
+      "blocked_by": [
+        "python-dunamai",
+        "python-httpcore",
+        "python-httpx",
+        "python-httpx2",
+        "python-truststore",
+        "python-uv-dynamic-versioning"
+      ]
     }
   ],
   "most_commonly_last_blocking": [
@@ -525,7 +534,7 @@
     },
     {
       "component": "python-matplotlib",
-      "count": 33,
+      "count": 35,
       "prerel_abi_blocked": true
     },
     {
@@ -537,16 +546,8 @@
       ]
     },
     {
-      "component": "python-twisted",
-      "count": 21,
-      "blocked_by": [
-        "python-httpcore",
-        "python-httpx"
-      ]
-    },
-    {
       "component": "python-sqlalchemy",
-      "count": 20,
+      "count": 21,
       "prerel_abi_blocked": true,
       "blocked_by": [
         "python-mysqlclient",
@@ -554,14 +555,12 @@
       ]
     },
     {
-      "component": "python-qt5",
-      "count": 18,
-      "prerel_abi_blocked": true
-    },
-    {
-      "component": "python-pyqt6",
-      "count": 13,
-      "prerel_abi_blocked": true
+      "component": "python-twisted",
+      "count": 21,
+      "blocked_by": [
+        "python-httpcore",
+        "python-httpx"
+      ]
     },
     {
       "component": "vtk",
@@ -578,7 +577,7 @@
     },
     {
       "component": "python-dns",
-      "count": 10,
+      "count": 11,
       "blocked_by": [
         "python-httpcore",
         "python-httpx"
@@ -589,6 +588,14 @@
       "count": 9
     },
     {
+      "component": "python-wxpython4",
+      "count": 8,
+      "prerel_abi_blocked": true,
+      "blocked_by": [
+        "cmake"
+      ]
+    },
+    {
       "component": "glade",
       "count": 7
     },
@@ -597,14 +604,6 @@
       "count": 7,
       "blocked_by": [
         "python-ddt"
-      ]
-    },
-    {
-      "component": "python-wxpython4",
-      "count": 5,
-      "prerel_abi_blocked": true,
-      "blocked_by": [
-        "cmake"
       ]
     },
     {
@@ -647,11 +646,23 @@
       "count": 4
     },
     {
+      "component": "python-peewee",
+      "count": 4,
+      "blocked_by": [
+        "python-apsw",
+        "python-psycopg3"
+      ]
+    },
+    {
       "component": "python-flexmock",
       "count": 4,
       "blocked_by": [
         "python-twisted"
       ]
+    },
+    {
+      "component": "python-reportlab",
+      "count": 4
     }
   ],
   "most_commonly_last_blocking_combinations": [
@@ -718,8 +729,15 @@
         "gnuradio",
         "python-pyopengl",
         "python-pyqtgraph",
-        "python-qt5",
         "python-zmq"
+      ],
+      "count": 5
+    },
+    {
+      "components": [
+        "python-matplotlib",
+        "python-mpmath",
+        "sympy"
       ],
       "count": 5
     },
@@ -754,14 +772,6 @@
     },
     {
       "components": [
-        "python-matplotlib",
-        "python-mpmath",
-        "sympy"
-      ],
-      "count": 4
-    },
-    {
-      "components": [
         "python-astropy",
         "python-pytest-arraydiff",
         "python-pytest-astropy"
@@ -779,13 +789,6 @@
       "components": [
         "pylint",
         "python-astroid"
-      ],
-      "count": 4
-    },
-    {
-      "components": [
-        "python-pyqt6",
-        "python-qt5"
       ],
       "count": 4
     },
@@ -809,6 +812,14 @@
         "python-blosc2",
         "python-ndindex",
         "python-tables"
+      ],
+      "count": 3
+    },
+    {
+      "components": [
+        "python-arrow",
+        "python-isoduration",
+        "python-rfc3339-validator"
       ],
       "count": 3
     }

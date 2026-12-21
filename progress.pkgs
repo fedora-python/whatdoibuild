@@ -11,7 +11,6 @@ glade
 gnumeric
 httpie
 lammps
-libarrow
 mock
 nordugrid-arc
 obs-studio
@@ -39,7 +38,6 @@ python-demjson
 dftd4
 dionaea
 python-django-cacheops
-espresso
 python-et_xmlfile
 python-exrex
 python-extras
@@ -59,7 +57,6 @@ libcomps
 libpst
 librepo
 python-lmdb
-lttng-tools
 python-matplotlib
 python-mechanicalsoup
 python-mirrors-countme
@@ -79,8 +76,8 @@ python-precis_i18n
 python-py-walk
 pygame
 python-pyliblzfse
+python-pyogrio::bootstrap:::
 pyproj
-python-pyqt6
 python-pyquery
 python-pyscf
 pysvn
@@ -88,10 +85,12 @@ python-pyswip
 python-pytaglib
 python-pytest-cases
 python-pytest-cid
+python-pytest-qt
 python-pytest-subprocess
 python-pytools
 python-pyvlx
-python-qt5
+python-qcustomplot-pyqt
+python-qpageview
 python-recommonmark
 python-reportlab
 python-requests-download
@@ -120,6 +119,7 @@ python-zstd
 remmina
 rpm-head-signing
 rpmlint
+scribus
 systemtap
 tito
 xen
