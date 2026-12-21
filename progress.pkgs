@@ -6,6 +6,9 @@ ceph
 cockpit
 collectd
 criu
+quodlibet
+glade
+gnumeric
 httpie
 lammps
 libarrow
@@ -14,8 +17,9 @@ nordugrid-arc
 obs-studio
 pyotherside
 COPASI
-python-aioquic
 python-aiounittest
+akonadi-calendar
+akonadi-server
 antlr4-project
 python-apsw
 python-astroid
@@ -42,7 +46,6 @@ python-extras
 python-fakeredis
 python-falcon
 python-gast
-pygobject3
 python-gpxpy
 python-html5-parser
 python-indexed_gzip
@@ -67,10 +70,8 @@ python-nest-asyncio
 python-numcodecs
 python-odfdo
 python-oletools::bootstrap:::
-python-omemo-dr
 onnxruntime
 openmeeg
-openvswitch
 python-parsel
 python-parso
 python-persist-queue
@@ -79,6 +80,7 @@ python-py-walk
 pygame
 python-pyliblzfse
 pyproj
+python-pyqt6
 python-pyquery
 python-pyscf
 pysvn
@@ -89,6 +91,7 @@ python-pytest-cid
 python-pytest-subprocess
 python-pytools
 python-pyvlx
+python-qt5
 python-recommonmark
 python-reportlab
 python-requests-download
@@ -102,12 +105,12 @@ python-stdlibs
 python-svgwrite
 python-time-machine
 python-tornado
-python-tpm2-pytss
 trademgen
 python-triton
 python-ukkonen
 uwsgi
 vapoursynth
+xapps
 python-xeddsa
 python-xmlschema
 python-yapf

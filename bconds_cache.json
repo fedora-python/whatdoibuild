@@ -3502,6 +3502,67 @@
           "python3dist(setuptools) >= 77"
         ]
       }
+    ],
+    "python-itemadapter": [
+      {
+        "withs": [
+          "bootstrap"
+        ],
+        "id": "python-itemadapter::bootstrap:::",
+        "srpm_filename": "python-itemadapter-0.14.0-4.fc46~bootstrap.src.rpm",
+        "buildrequires": [
+          "(python3dist(tomli) if python3-devel < 3.11)",
+          "pyproject-rpm-macros",
+          "python3-devel",
+          "python3dist(attrs) >= 22.1",
+          "python3dist(hatchling)",
+          "python3dist(packaging)",
+          "python3dist(pip) >= 19",
+          "python3dist(pydantic) >= 2.7",
+          "python3dist(pytest) >= 9",
+          "python3dist(pytest-cov) >= 7",
+          "python3dist(tox) >= 4.25",
+          "python3dist(tox-current-env) >= 0.0.16"
+        ]
+      }
+    ],
+    "kiwi": [
+      {
+        "withs": [
+          "bootstrap"
+        ],
+        "id": "kiwi::bootstrap:::",
+        "srpm_filename": "kiwi-11.1.31-1.fc46~bootstrap.1.src.rpm",
+        "buildrequires": [
+          "(python3dist(tomli) if python3-devel < 3.11)",
+          "bash-completion",
+          "dracut",
+          "fdupes",
+          "gcc",
+          "make",
+          "pkgconfig(systemd)",
+          "pyproject-rpm-macros",
+          "python3-devel",
+          "python3dist(cerberus) >= 1.3",
+          "python3dist(click)",
+          "python3dist(lxml) >= 4.6",
+          "python3dist(packaging)",
+          "python3dist(pip) >= 19",
+          "python3dist(poetry-core) >= 1.2",
+          "python3dist(pytest) >= 7",
+          "python3dist(pytest-xdist)",
+          "python3dist(pyyaml) >= 5.4",
+          "python3dist(requests) >= 2.25",
+          "python3dist(rich) >= 13.9.4",
+          "python3dist(simplejson) >= 3.17",
+          "python3dist(sphinx)",
+          "python3dist(sphinx-rtd-theme)",
+          "python3dist(typer) >= 0.19",
+          "selinux-policy",
+          "selinux-policy-devel",
+          "shadow-utils"
+        ]
+      }
     ]
   }
 }

@@ -591,3 +591,6 @@ withs = ["bootstrap"]
 
 [[bconds.python-itemadapter]]
 withs = ["bootstrap"]
+
+[[bconds.kiwi]]
+withs = ["bootstrap"]
