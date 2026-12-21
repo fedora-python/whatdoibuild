@@ -588,3 +588,6 @@ withs = ["bootstrap"]
 
 [[bconds.python-mako]]
 withs = ["bootstrap"]
+
+[[bconds.python-itemadapter]]
+withs = ["bootstrap"]
