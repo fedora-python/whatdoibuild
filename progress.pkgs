@@ -12,7 +12,6 @@ gnumeric
 httpie
 lammps
 mock
-netgen-mesher
 nfsometer
 nordugrid-arc
 obs-studio
@@ -25,6 +24,7 @@ antlr4-project
 python-apsw
 python-astroid
 python-backrefs
+python-basemap
 python-beartype
 python-behave
 bmap-tools
@@ -47,7 +47,6 @@ python-falcon
 python-fsleyes-widgets
 python-gast
 python-gpxpy
-python-graph-tool
 python-html5-parser
 python-indexed_gzip
 python-inquirer
@@ -60,20 +59,17 @@ libcomps
 libpst
 librepo
 python-lmdb
-materialx
+python-mailman-web
 python-matplotlib-scalebar
 python-mechanicalsoup
 python-mirrors-countme
 mod_wsgi
 python-msgspec
-python-mysqlclient
 python-nest-asyncio
 python-numcodecs
 python-odfdo
 python-oletools::bootstrap:::
 onnxruntime
-opencv
-OpenImageIO
 openmeeg
 python-parsel
 python-parso
@@ -83,7 +79,6 @@ python-py-walk
 pygame
 python-pygraphviz
 python-pyliblzfse
-pyproj
 python-pyquery
 python-pyscf
 pysvn
@@ -106,6 +101,7 @@ root
 python-sentry-sdk
 python-serpent
 python-socksio
+python-sqlalchemy
 python-stdlibs
 python-svgwrite
 python-time-machine
