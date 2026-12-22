@@ -14,11 +14,6 @@
       ]
     },
     {
-      "component": "python-matplotlib",
-      "count": 115,
-      "prerel_abi_blocked": true
-    },
-    {
       "component": "python-yarl",
       "count": 87,
       "blocked_by": [
@@ -208,7 +203,6 @@
         "ipython",
         "python-asttokens",
         "python-jedi",
-        "python-matplotlib",
         "python-parso",
         "python-stack-data"
       ]
@@ -259,7 +253,6 @@
         "python-asttokens",
         "python-cloudpickle",
         "python-jedi",
-        "python-matplotlib",
         "python-mpmath",
         "python-parso",
         "python-stack-data"
@@ -423,14 +416,6 @@
       ]
     },
     {
-      "component": "vtk",
-      "count": 27,
-      "prerel_abi_blocked": true,
-      "blocked_by": [
-        "vtk"
-      ]
-    },
-    {
       "component": "python-oslo-serialization",
       "count": 27,
       "blocked_by": [
@@ -501,8 +486,7 @@
       "component": "python-shapely",
       "count": 21,
       "blocked_by": [
-        "pyproj",
-        "python-matplotlib"
+        "pyproj"
       ]
     },
     {
@@ -515,6 +499,23 @@
         "python-httpx2",
         "python-truststore",
         "python-uv-dynamic-versioning"
+      ]
+    },
+    {
+      "component": "python-jupyter-events",
+      "count": 21,
+      "blocked_by": [
+        "python-arrow",
+        "python-isoduration",
+        "python-rfc3339-validator"
+      ]
+    },
+    {
+      "component": "python-jupyter-server-terminals",
+      "count": 21,
+      "blocked_by": [
+        "python-terminado",
+        "python-tornado"
       ]
     }
   ],
@@ -533,11 +534,6 @@
       ]
     },
     {
-      "component": "python-matplotlib",
-      "count": 35,
-      "prerel_abi_blocked": true
-    },
-    {
       "component": "python-msrest",
       "count": 25,
       "blocked_by": [
@@ -547,7 +543,7 @@
     },
     {
       "component": "python-sqlalchemy",
-      "count": 21,
+      "count": 22,
       "prerel_abi_blocked": true,
       "blocked_by": [
         "python-mysqlclient",
@@ -560,14 +556,6 @@
       "blocked_by": [
         "python-httpcore",
         "python-httpx"
-      ]
-    },
-    {
-      "component": "vtk",
-      "count": 12,
-      "prerel_abi_blocked": true,
-      "blocked_by": [
-        "vtk"
       ]
     },
     {
@@ -588,14 +576,6 @@
       "count": 9
     },
     {
-      "component": "python-wxpython4",
-      "count": 8,
-      "prerel_abi_blocked": true,
-      "blocked_by": [
-        "cmake"
-      ]
-    },
-    {
       "component": "glade",
       "count": 7
     },
@@ -607,20 +587,19 @@
       ]
     },
     {
+      "component": "python-astropy",
+      "count": 6,
+      "blocked_by": [
+        "python-pytest-arraydiff",
+        "python-pytest-astropy",
+        "python-scikit-image"
+      ]
+    },
+    {
       "component": "python-arrow",
       "count": 5,
       "blocked_by": [
         "python-dateparser"
-      ]
-    },
-    {
-      "component": "python-astropy",
-      "count": 5,
-      "blocked_by": [
-        "python-matplotlib",
-        "python-pytest-arraydiff",
-        "python-pytest-astropy",
-        "python-scikit-image"
       ]
     },
     {
@@ -636,6 +615,10 @@
         "python-tornado",
         "python-yarl"
       ]
+    },
+    {
+      "component": "python-reportlab",
+      "count": 5
     },
     {
       "component": "ansible-core",
@@ -661,8 +644,27 @@
       ]
     },
     {
-      "component": "python-reportlab",
-      "count": 4
+      "component": "python-psycopg3",
+      "count": 4,
+      "blocked_by": [
+        "python-shapely"
+      ]
+    },
+    {
+      "component": "python-google-auth",
+      "count": 4,
+      "blocked_by": [
+        "python-aiohttp",
+        "python-yarl"
+      ]
+    },
+    {
+      "component": "python-dulwich",
+      "count": 3,
+      "blocked_by": [
+        "python-aiohttp",
+        "python-yarl"
+      ]
     }
   ],
   "most_commonly_last_blocking_combinations": [
@@ -681,7 +683,23 @@
         "python-parso",
         "python-stack-data"
       ],
+      "count": 11
+    },
+    {
+      "components": [
+        "python-fsspec",
+        "python-mpmath",
+        "python-torch",
+        "sympy"
+      ],
       "count": 9
+    },
+    {
+      "components": [
+        "python-mpmath",
+        "sympy"
+      ],
+      "count": 8
     },
     {
       "components": [
@@ -717,15 +735,6 @@
     },
     {
       "components": [
-        "python-fsspec",
-        "python-mpmath",
-        "python-torch",
-        "sympy"
-      ],
-      "count": 6
-    },
-    {
-      "components": [
         "gnuradio",
         "python-pyopengl",
         "python-pyqtgraph",
@@ -735,9 +744,9 @@
     },
     {
       "components": [
-        "python-matplotlib",
-        "python-mpmath",
-        "sympy"
+        "python-astropy",
+        "python-pytest-arraydiff",
+        "python-pytest-astropy"
       ],
       "count": 5
     },
@@ -772,9 +781,9 @@
     },
     {
       "components": [
-        "python-astropy",
-        "python-pytest-arraydiff",
-        "python-pytest-astropy"
+        "python-cloudpickle",
+        "python-joblib",
+        "python-scikit-learn"
       ],
       "count": 4
     },
@@ -814,20 +823,7 @@
         "python-tables"
       ],
       "count": 3
-    },
-    {
-      "components": [
-        "python-arrow",
-        "python-isoduration",
-        "python-rfc3339-validator"
-      ],
-      "count": 3
     }
   ],
-  "dependency_loops": [
-    [
-      "vtk",
-      "vtk"
-    ]
-  ]
+  "dependency_loops": []
 }

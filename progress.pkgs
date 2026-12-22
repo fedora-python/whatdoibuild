@@ -12,6 +12,8 @@ gnumeric
 httpie
 lammps
 mock
+netgen-mesher
+nfsometer
 nordugrid-arc
 obs-studio
 pyotherside
@@ -32,7 +34,6 @@ python-bytecode
 python-circuitbreaker
 llvm21
 llvm22
-cmake
 python-crypto
 python-demjson
 dftd4
@@ -43,8 +44,10 @@ python-exrex
 python-extras
 python-fakeredis
 python-falcon
+python-fsleyes-widgets
 python-gast
 python-gpxpy
+python-graph-tool
 python-html5-parser
 python-indexed_gzip
 python-inquirer
@@ -57,7 +60,8 @@ libcomps
 libpst
 librepo
 python-lmdb
-python-matplotlib
+materialx
+python-matplotlib-scalebar
 python-mechanicalsoup
 python-mirrors-countme
 mod_wsgi
@@ -68,6 +72,8 @@ python-numcodecs
 python-odfdo
 python-oletools::bootstrap:::
 onnxruntime
+opencv
+OpenImageIO
 openmeeg
 python-parsel
 python-parso
@@ -75,8 +81,8 @@ python-persist-queue
 python-precis_i18n
 python-py-walk
 pygame
+python-pygraphviz
 python-pyliblzfse
-python-pyogrio::bootstrap:::
 pyproj
 python-pyquery
 python-pyscf
